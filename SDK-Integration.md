@@ -18,6 +18,9 @@ To use it, add the following to your `build.gradle` file:<br>
 ```
     repositories { 
         jcenter () 
+        maven {
+            url 'https://dl.bintray.com/loopme/maven'
+        }
     }
 ```
 
