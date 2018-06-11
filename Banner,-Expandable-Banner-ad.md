@@ -5,7 +5,7 @@
 ```xml
 <activity android:name="ActivityWhereBannerLocated" android:hardwareAccelerated="true"/>
 ```
-* Add `FrameLayout` in layout xml
+* Add `FrameLayout` in layout xml (NOTE: `LoopMeBannerView.class` is deprecated)
 ```xml
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
         android:id="@+id/container"
