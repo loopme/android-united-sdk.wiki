@@ -1,0 +1,34 @@
+**There are 2 ways**:<br>
+1. Download latest version of SDK ( `loopme-sdk-[version].aar` file) and put it in folder `libs`. <br>
+Add dependency to `loopme-sdk` in your project ( `build.gradle` file):<br>
+
+```
+    repositories { 
+        flatDir { 
+	    dirs 'libs' 
+	} 
+    }
+```
+```
+    dependencies { compile ( name: 'loopme-sdk-[version]', ext: 'aar' ) } <br >
+```
+2. LoopMe SDK is available as an AAR via jCenter.<br>
+To use it, add the following to your `build.gradle` file:<br>
+
+```
+    repositories { 
+        jcenter () 
+    }
+```
+
+```
+    dependencies { compile 'com.loopme:loopme-sdk:5.2.8@aar' }
+```
+
+<br>An appKey is required to use the `loopme-sdk`. The appKey uniquely identifies your app to the LoopMe ad network. (Example appKey: 7643ba4d53.) To get an appKey visit the **[LoopMe Dashboard](https://app.loopme.com/login/)**, and follow **[instruction](https://docs.google.com/document/d/1mXoWMVMvrfd5URvpWfCnFt89uL96PgT7usisCTa1K34/edit#)**. <br>
+
+<b>Note</b>: For testing purposes better to use pre-installed app keys:<br>
+For interstitial - `LoopMeInterstitial.TEST_PORT_INTERSTITIAL` and `LoopMeInterstitial.TEST_LAND_INTERSTITIAL`<br>
+For banner and native video - `LoopMeBanner.TEST_MPU_BANNER`
+<br><br>Then if everything is ok, you can change pre-installed app key to your real app key.
+<br>Integration instructions for different ad types (Image / Rich media / Video / 360 video) are same.

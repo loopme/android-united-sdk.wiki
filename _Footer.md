@@ -1,0 +1,1 @@
+![Footer](https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/loopme_footer.png)

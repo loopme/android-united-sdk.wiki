@@ -1,0 +1,32 @@
+Interstitial (full screen) ads
+<details>
+     <summary>Image ad</summary>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/static.jpg"/>
+</details>
+<details>
+     <summary>Native video</summary>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/interstitial.gif"/>
+</details>
+<details>
+     <summary>Rich Media ad</summary>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/html.gif"/>
+</details><br>
+
+Banner Ads
+<details>
+     <summary>Banner ad</summary>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/simple_banner.gif"/>
+</details>
+<details>
+     <summary>Banner ad in minimized mode</summary>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/simple_banner_minimized.gif"/>
+</details>
+<details>
+     <summary>Expandable banner ad</summary>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/expandable_banner_1.gif"/>
+</details><br>
+
+Both formats support:
+* Preloaded video ads - video starts immediately without buffering
+* In-app ad reward notifications, including video view completed
+* 360 video ad format
