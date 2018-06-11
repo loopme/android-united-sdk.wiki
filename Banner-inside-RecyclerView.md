@@ -1,5 +1,5 @@
 
-* Update `AndroidManifest.xml`
+* Update `AndroidManifest.xml`, set attribute `hardwareAccelerated` to `true`
 ```xml
 <activity android:name="ActivityWhereBannerLocated" android:hardwareAccelerated="true"/>
 ```
