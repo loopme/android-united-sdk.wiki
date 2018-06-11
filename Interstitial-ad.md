@@ -8,7 +8,7 @@ public class YourActivity extends Activity implements LoopMeInterstitial.Listene
   protected void onCreate(Bundle savedInstanceState) {
 	super.onCreate(savedInstanceState);
 
-	mInterstitial = new LoopMeInterstitial(YOUR_APPKEY, this);
+	mInterstitial = LoopMeInterstitial.getInstanse(YOUR_APPKEY, this);
 	mInterstitial.setListener(this);
 	
 	mInterstitial.load();
