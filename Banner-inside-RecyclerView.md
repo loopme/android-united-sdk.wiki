@@ -4,15 +4,14 @@
 <activity android:name="ActivityWhereBannerLocated" android:hardwareAccelerated="true"/>
 ```
 * Create xml layout for ad
+in list_ad_row.xml
 ```xml
-list_ad_row.xml
-
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/container"
     android:layout_width="match_parent"
     android:layout_height="wrap_content">
 
-    <com.loopme.LoopMeBannerView
+    <FrameLayout
         android:id="@+id/lm_banner_view"
         android:layout_width="300dp"
         android:layout_height="250dp"
