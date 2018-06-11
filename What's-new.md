@@ -1,97 +1,33 @@
-**Version 5.2.8**
-- Added Expandable banner format
-- Reduced the amount of debug events communicated between SDK and ad server
-- Ads got access to read cookies. It improved the work of cookie dependent ads
-- Reorganized events helping on integration phase
-- Increased the minimum required API level from 19 level to 21. Android 5.0 is now the minimum OS version that gets ads. Lower versions will not generate requests and be filled.
-- Updated and cleaned up Samples used for integration
+## What's new ##
 
-**Version 5.2.7**
-- Removed deadlock fix for android 4.4
+Please meet our New United SDK. It combines multiple premium ads technologies with the highest performance and lean resource consumption.
 
-**Version 5.2.6**
-- Bug fix
+**Version 6.0.1**
+1. Support interstitial and banner ads of the following formats:
+- VAST 2.0, 3.0, 4.0
+- VPAID 2.0
+- MRAID 2.0
+2. Ads Smart Loading feature
+3. Highly Reduced resource consumption
+4. Supports MOAT Viewability measurement
 
-**Version 5.2.5**
-- Ads targeting improvements
+**Version 6.0.2**
+- Added unsupported file format detection fro VPAID creatives
+- Multiformat ad spots - combine several ad formats in a single spot to increase fill rate. 
+- VAST 4.0 support
+- Expandable banner ad format support
+- Updated list view ad unit
+- Updated samples 
+- Debugging reporting improvements
+- Access to read cookies for better HTML ads compliancy
+- A minimum API level supported increased to 21 (Android 5.0)
 
-**Version 5.2.4**
-- Bug fix
+**Version 6.1.0**
+- Added GDPR support
+- removed enableAapt options(as deprecated)
 
-**Version 5.2.3**
-- Ads targeting improvements
+**Version 6.1.1**
+- Changed gradle dependencies
 
-**Version 5.2.2**
-- Bug fix
-
-**Version 5.2.1**
-- Ads targeting improvements
-
-**Version 5.2**
-- Display rate improvements (Smart loading)
-
-**Version 5.1.18**
-- Integration improvements
-
-**Version 5.1.17**
-- Integration improvements
-
-**Version 5.1.16**
-- Integration improvements
-
-**Version 5.1.15**
-- Ads targeting improvements
-
-**Version 5.1.14**
-- Bug fix
-
-**Version 5.1.13**
-- Ads targeting improvements
-
-**Version 5.1.12**
-- Added MOAT SDK viewability measurement support for Native and Rich Media ads
-
-**Version 5.1.11**
-- Ads targeting improvements
-
-**Version 5.1.10**
-- Bug fixes. Added AMR support
-
-**Version 5.1.9**
-- Bug fixes. Added AMR support
-
-**Version 5.1.8**
-- Bug fixes. Added AMR support
-
-**Version 5.1.8**
-- Performance improvements. Bug fixes.
-- MRAID compliancy improvements
-
-**Version 5.1.7**
-- Ads targeting improvements: better fit to device type and screens
-
-**Version 5.1.6**
-- Bug fixing
-
-**Version 5.1.5**
-- Bug fixing
-- Ads delivery performance improvements
-
-**Version 5.1.4**
-- Added Corona plugin support
-
-**Version 5.1.3**
-- Bug fixes
-
-**Version 5.1.2**
-- Ads delivery performance improvements
-
-**Version 5.1.1**
-- Bug fixes
-
-**Version 5.1.0**
-- Updated error log
-- Bug fixes
-
-See **[Changelog](https://github.com/loopme/loopme-android-sdk/blob/master/CHANGELOG.md)**
-
+**Version 6.1.2**
+- Fixed NPE due parsing xml
