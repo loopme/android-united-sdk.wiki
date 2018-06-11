@@ -3,8 +3,8 @@
 ```xml
 <activity android:name="ActivityWhereBannerLocated" android:hardwareAccelerated="true"/>
 ```
-* Create xml layout for ad
-in list_ad_row.xml
+* Create xml layout for ad (<b>NOTE:</b> `LoopMeBannerView.class` is deprecated)
+<br/>in list_ad_row.xml
 ```xml
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/container"
