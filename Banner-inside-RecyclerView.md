@@ -26,7 +26,7 @@
 public class YourActivity extends Activity implements LoopMeBanner.Listener {
   
   private RecyclerView recyclerView;
-  private NativeVideoAdapter mNativeVideoAdapter;
+  private NativeVideoRecyclerAdapter mNativeVideoRecyclerAdapter;
   private String mAppKey = YOUR_APPKEY;
 
   @Override
@@ -38,16 +38,26 @@ public class YourActivity extends Activity implements LoopMeBanner.Listener {
 	YourCustomAdapter adapter = new YourCustomAdapter(this, mList);
 
         //Init LoopMe adapter
-        mNativeVideoAdapter = new NativeVideoAdapter(adapter, this, recyclerView);
-        mNativeVideoAdapter.putAdWithAppKeyToPosition(mAppKey, 1);
-        mNativeVideoAdapter.setAdListener(this);
+        mNativeVideoRecyclerAdapter = new NativeVideoRecyclerAdapter(adapter, this, recyclerView);
+        mNativeVideoRecyclerAdapter.putAdWithAppKeyToPosition(mAppKey, 1);
+        mNativeVideoRecyclerAdapter.setAdListener(this);
         NativeVideoBinder binder = new NativeVideoBinder.Builder(R.layout.list_ad_row)
                 .setLoopMeBannerViewId(R.id.lm_banner_view)
                 .build();
-        mNativeVideoAdapter.setViewBinder(binder);
+        mNativeVideoRecyclerAdapter.setViewBinder(binder);
+        recyclerView.setAdapter(mNativeVideoRecyclerAdapter);
+    
 
-        mListView.setAdapter(mNativeVideoAdapter);
-        mNativeVideoAdapter.loadAds();
+        // Configure minimized mode (Optional)
+        // start of optional block
+        RelativeLayout root = (RelativeLayout) view.findViewById(R.id.recycler_root_view);
+        MinimizedMode mode = new MinimizedMode(root, recyclerView);
+        mNativeVideoRecyclerAdapter.setMinimizedMode(mode);
+        // end of optional block
+
+        recyclerView.setAdapter(mNativeVideoRecyclerAdapter);
+        mNativeVideoRecyclerAdapter.setListener(this);
+        mNativeVideoRecyclerAdapter.loadAds();
   }
   
   @Override
