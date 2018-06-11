@@ -27,3 +27,5 @@
 
 **Version 6.1.2**
 - Fixed NPE due parsing xml
+
+See [Changelog](CHANGELOG.md)
