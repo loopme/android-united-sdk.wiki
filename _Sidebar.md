@@ -11,4 +11,4 @@
 * [FAQ](./FAQ)
 * [License](./License)
 * [What's-new](./What's-new)
-* [Change Log.md](https://github.com/loopme/loopme-android-sdk/blob/master/CHANGELOG.md)
+* [Change Log.md](https://github.com/loopme/android-united-sdk/blob/master/CHANGELOG.md)
