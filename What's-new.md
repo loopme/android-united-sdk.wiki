@@ -28,4 +28,4 @@
 **Version 6.1.2**
 - Fixed NPE due parsing xml
 
-See [Changelog](CHANGELOG.md)
+See **[Changelog](https://github.com/loopme/android-united-sdk/blob/master/CHANGELOG.md)**
