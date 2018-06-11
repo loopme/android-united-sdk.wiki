@@ -1,7 +1,7 @@
 
 `LoopMeBanner` class provides facilities to display a custom size ads during natural transition points in your application.
 
-* Update `AndroidManifest.xml`
+* Update `AndroidManifest.xml, set attribute `hardwareAccelerated` to `true`
 ```xml
 <activity android:name="ActivityWhereBannerLocated" android:hardwareAccelerated="true"/>
 ```
