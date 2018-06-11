@@ -34,7 +34,7 @@ public class SimpleBannerActivity extends AppCompatActivity implements LoopMeBan
 
         mAdSpace = (FrameLayout) findViewById(R.id.video_ad_spot);
 
-        mBanner =new LoopMeBanner(YOUR_APPKEY, this);
+        mBanner = LoopMeBanner.getInstance(YOUR_APPKEY, this);
         mBanner.setListener(this);
         mBanner.bindView(mAdSpace);
         mBanner.load();
