@@ -25,7 +25,7 @@
 ```java
 public class YourActivity extends Activity implements LoopMeBanner.Listener {
   
-  private ListView mListView;
+  private RecyclerView recyclerView;
   private NativeVideoAdapter mNativeVideoAdapter;
   private String mAppKey = YOUR_APPKEY;
 
@@ -38,7 +38,7 @@ public class YourActivity extends Activity implements LoopMeBanner.Listener {
 	YourCustomAdapter adapter = new YourCustomAdapter(this, mList);
 
         //Init LoopMe adapter
-        mNativeVideoAdapter = new NativeVideoAdapter(adapter, this, mListView);
+        mNativeVideoAdapter = new NativeVideoAdapter(adapter, this, recyclerView);
         mNativeVideoAdapter.putAdWithAppKeyToPosition(mAppKey, 1);
         mNativeVideoAdapter.setAdListener(this);
         NativeVideoBinder binder = new NativeVideoBinder.Builder(R.layout.list_ad_row)
