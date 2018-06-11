@@ -11,7 +11,7 @@
         android:id="@+id/container"
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
-    <com.loopme.LoopMeBannerView
+    <FrameLayout
         android:id="@+id/video_ad_spot"
         android:layout_width="300dp"
         android:layout_height="250dp"
@@ -24,7 +24,7 @@
 public class SimpleBannerActivity extends AppCompatActivity implements LoopMeBanner.Listener {
 
     private LoopMeBanner mBanner;
-    private LoopMeBannerView mAdSpace;
+    private FrameLayout mAdSpace;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -32,9 +32,9 @@ public class SimpleBannerActivity extends AppCompatActivity implements LoopMeBan
 
         //some code
 
-        mAdSpace = (LoopMeBannerView) findViewById(R.id.video_ad_spot);
+        mAdSpace = (FrameLayout) findViewById(R.id.video_ad_spot);
 
-        mBanner = LoopMeBanner.getInstance(YOUR_APPKEY, this);
+        mBanner =new LoopMeBanner(YOUR_APPKEY, this);
         mBanner.setListener(this);
         mBanner.bindView(mAdSpace);
         mBanner.load();
