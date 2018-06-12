@@ -27,7 +27,7 @@
      <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/expandable_banner_1.gif"/>
 </details><br>
 
-Both formats support:
+Both formats Interstitial and Banner support:
 * Preloaded video ads - video starts immediately without buffering
 * In-app ad reward notifications, including video view completed
 * 360 video ad format
