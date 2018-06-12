@@ -9,6 +9,7 @@
 * [Sample projects](./Sample-projects)
 * [Advanced settings](./Advanced-Settings)
 * [FAQ](./FAQ)
-* [License](./License)
 * [What's-new](./What's-new)
 * [Change Log.md](https://github.com/loopme/android-united-sdk/blob/master/CHANGELOG.md)
+* [License](./License)
+
