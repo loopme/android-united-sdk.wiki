@@ -74,7 +74,7 @@ public class YourActivity extends Activity implements LoopMeBanner.Listener {
 }
 ```
 Ad will be shown automaticly after load complete. 
-<br/> If you would like to achieve **[Minimized mode behaviour (like hovering video)](https://github.com/loopme/android-united-sdk/wiki/Features)** for banner add next sample of code before loading ad:
+<br/> If you would like to achieve **[Minimized mode behaviour](https://github.com/loopme/android-united-sdk/wiki/Features)** for banner add next sample of code before loading ad:
 ```
    RelativeLayout root = (RelativeLayout) view.findViewById(R.id.recycler_root_view);
    MinimizedMode mode = new MinimizedMode(root, recyclerView);
