@@ -43,5 +43,5 @@ Implement `LoopMeInterstitial.Listener` in order to receive notifications during
  * `onLoopMeInterstitialExpired`: triggered when interstitial ad is expired, it is recommended to re-load
 
 <br/> For testing purposes you can use next app keys:
-<br/> **test_interstitial_p** - portrait video ad
-<br/> **test_interstitial_l** - landscape video ad.
+<br/> **test_interstitial_p** - Portrait video ad
+<br/> **test_interstitial_l** - Landscape video ad.
