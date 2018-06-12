@@ -79,4 +79,4 @@ Implement `LoopMeBanner.Listener` in order to receive notifications during the l
 
 <br/>**For testing purposes you can use next app keys:** 
 <br/> Image banner ad 300x250 - **c86c5dc282** 
-<br/> Expandable banner 320x50 - **92f70490fa**
+<br/> Expandable banner 320x50 - **15ddef01d6**
