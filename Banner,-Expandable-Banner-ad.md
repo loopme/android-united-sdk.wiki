@@ -77,6 +77,6 @@ Implement `LoopMeBanner.Listener` in order to receive notifications during the l
  * `onLoopMeBannerExpired`: triggered when banner is expired, it is recommended to re-load
  * `onLoopMeBannerLeaveApp`: triggered if SDK initiated app switching. E.g after click on ad user is redirected to market (or any other native app)
 
-<br/> For testing purposes you can use next app keys:
+<br/>**For testing purposes you can use next app keys:** 
 <br/> Image banner ad 300x250 - **c86c5dc282** 
 <br/> Expandable banner 320x50 - **92f70490fa**
