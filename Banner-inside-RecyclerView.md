@@ -47,7 +47,6 @@ public class YourActivity extends Activity implements LoopMeBanner.Listener {
         mNativeVideoRecyclerAdapter.setViewBinder(binder);
         recyclerView.setAdapter(mNativeVideoRecyclerAdapter);
     
-
         // Configure minimized mode (Optional)
         // start of optional block
         RelativeLayout root = (RelativeLayout) view.findViewById(R.id.recycler_root_view);
