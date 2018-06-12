@@ -77,7 +77,7 @@ Ad will be shown automaticly after load complete.
 <br/> If you would like to achieve minimized mode behaviour (like hovering video) for banner add next sample of code before loading ad:
 ```
    RelativeLayout root = (RelativeLayout) view.findViewById(R.id.recycler_root_view);
-        MinimizedMode mode = new MinimizedMode(root, recyclerView);
-        mNativeVideoRecyclerAdapter.setMinimizedMode(mode);
+   MinimizedMode mode = new MinimizedMode(root, recyclerView);
+   mNativeVideoRecyclerAdapter.setMinimizedMode(mode);
 ```
 
