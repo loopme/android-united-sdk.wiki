@@ -1,9 +1,7 @@
-Interstitial (full screen) ads
+**[Interstitial (full screen) ads](https://github.com/loopme/android-united-sdk/wiki/Interstitial-ad)**
 <details>
      <summary>Image ad</summary>
      <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/static.jpg"/><br/>
-<summary>**[Implement this](https://github.com/loopme/android-united-sdk/wiki/Interstitial-ad)**</summary>
-
 </details>
 <details>
      <summary>Native video</summary>
@@ -14,7 +12,8 @@ Interstitial (full screen) ads
      <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/html.gif"/>
 </details><br>
 
-Banner Ads
+
+**[Banner Ads](https://github.com/loopme/android-united-sdk/wiki/Banner,-Expandable-Banner-ad)**
 <details>
      <summary>Banner ad</summary>
      <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/simple_banner.gif"/>
