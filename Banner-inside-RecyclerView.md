@@ -47,13 +47,8 @@ public class YourActivity extends Activity implements LoopMeBanner.Listener {
         mNativeVideoRecyclerAdapter.setViewBinder(binder);
         recyclerView.setAdapter(mNativeVideoRecyclerAdapter);
     
-        // Configure minimized mode (Optional)
-        // start of optional block
-        RelativeLayout root = (RelativeLayout) view.findViewById(R.id.recycler_root_view);
-        MinimizedMode mode = new MinimizedMode(root, recyclerView);
-        mNativeVideoRecyclerAdapter.setMinimizedMode(mode);
-        // end of optional block
-
+        // Here goes code for configuring minimized mode (Optional, see below)
+   
         recyclerView.setAdapter(mNativeVideoRecyclerAdapter);
         mNativeVideoRecyclerAdapter.setListener(this);
         mNativeVideoRecyclerAdapter.loadAds();
@@ -79,3 +74,10 @@ public class YourActivity extends Activity implements LoopMeBanner.Listener {
 }
 ```
 Ad will be shown automaticly after load complete. 
+<br/> If you would like to achieve minimized mode behaviour (like hovering video) for banner add next sample of code before loading ad:
+```
+   RelativeLayout root = (RelativeLayout) view.findViewById(R.id.recycler_root_view);
+        MinimizedMode mode = new MinimizedMode(root, recyclerView);
+        mNativeVideoRecyclerAdapter.setMinimizedMode(mode);
+```
+
