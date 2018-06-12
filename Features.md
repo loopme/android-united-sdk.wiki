@@ -13,7 +13,7 @@
 </details><br>
 
 
-**[Banner Ads](https://github.com/loopme/android-united-sdk/wiki/Banner,-Expandable-Banner-ad)**
+**[Banner Ads, Expandable Banner](https://github.com/loopme/android-united-sdk/wiki/Banner,-Expandable-Banner-ad)**
 <details>
      <summary>Banner ad</summary>
      <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/simple_banner.gif"/>
