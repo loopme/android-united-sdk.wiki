@@ -1,7 +1,7 @@
 Interstitial (full screen) ads
 <details>
      <summary>Image ad</summary>
-     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/static.jpg"/>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-android-sdk/assets/static.jpg"/><br/>
 **[Implement this](https://github.com/loopme/android-united-sdk/wiki/Interstitial-ad)**
 </details>
 <details>
