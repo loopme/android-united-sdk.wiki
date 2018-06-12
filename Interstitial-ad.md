@@ -41,3 +41,7 @@ Implement `LoopMeInterstitial.Listener` in order to receive notifications during
  * `onLoopMeInterstitialVideoDidReachEnd`: triggered when interstitial video ad has been completely watched
  * `onLoopMeInterstitialClicked`: triggered when interstitial ad was clicked
  * `onLoopMeInterstitialExpired`: triggered when interstitial ad is expired, it is recommended to re-load
+
+<br/> For testing purposes you can use next app keys:
+<br/> **test_interstitial_p**
+<br/> **test_interstitial_l**
