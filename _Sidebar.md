@@ -2,7 +2,7 @@
 * [Features](./Features)
 * [Requirements](./Requirements)
 * [SDK Integration](./SDK-Integration)
-* [Interstitial ad](./Interstitial-ad)
+   * [Interstitial ad](./Interstitial-ad)
 * [Banner, Expandable Banner ad](./Banner,-Expandable-Banner-ad)
 * [Banner inside RecyclerView](./Banner-inside-RecyclerView)
 * [Check integration](./Check-integration)
