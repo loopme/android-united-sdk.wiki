@@ -18,8 +18,11 @@
         android:layout_centerHorizontal="true" />
 </RelativeLayout>
 ```
+<b>NOTE:</b> There are constraints about FrameLayout size. Please set `FrameLayout width` and `height` to: <br/>
+* `320dp` and `50dp` in case of `Expandable banner`.
+* `300dp` and `250dp` in another cases such as for `RichMedia Ad` and `Video`.<br/>
 
-* Init `LoopMeBanner`
+ **`LoopMeBanner` Initialization.**
 ```java
 public class SimpleBannerActivity extends AppCompatActivity implements LoopMeBanner.Listener {
 
