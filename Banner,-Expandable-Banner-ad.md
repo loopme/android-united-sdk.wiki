@@ -19,8 +19,8 @@
 </RelativeLayout>
 ```
 <b>NOTE:</b> There are constraints about FrameLayout size. Please set `FrameLayout width` and `height` to: <br/>
-* `320dp` and `50dp` in case of `Expandable banner`.
-* `300dp` and `250dp` in another cases such as for `RichMedia Ad` and `Video`.<br/>
+* `320dp` and `50dp` in case of `Expandable` banner.
+* `300dp` and `250dp` in another cases such as for `RichMedia Ad`, `Image` and `Video`.<br/>
 
  **`LoopMeBanner` Initialization.**
 ```java
@@ -81,5 +81,5 @@ Implement `LoopMeBanner.Listener` in order to receive notifications during the l
  * `onLoopMeBannerLeaveApp`: triggered if SDK initiated app switching. E.g after click on ad user is redirected to market (or any other native app)
 
 <br/>**For testing purposes you can use next app keys:** 
-<br/> Image banner ad 300x250 - **c86c5dc282** 
-<br/> Expandable banner 320x50 - **15ddef01d6**
+<br/> `Image` banner ad `300x250` - **c86c5dc282** 
+<br/> `Expandable` banner `320x50` - **15ddef01d6**
