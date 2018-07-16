@@ -28,4 +28,7 @@
 **Version 6.1.2**
 - Fixed NPE due parsing xml
 
+**Version 6.1.4**
+- Retrofit is removed
+
 See **[Changelog](https://github.com/loopme/android-united-sdk/blob/master/CHANGELOG.md)**
