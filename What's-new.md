@@ -28,7 +28,8 @@
 **Version 6.1.2**
 - Fixed NPE due parsing xml
 
-**Version 6.1.4**
+**Version 6.1.5**
 - Retrofit is removed
+- GDPR Consent with presented CMP SDK compatibility 
 
 See **[Changelog](https://github.com/loopme/android-united-sdk/blob/master/CHANGELOG.md)**
