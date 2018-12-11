@@ -1,5 +1,5 @@
 **There are 2 ways**:<br>
-1. Download latest version of SDK ( `loopme-sdk-[version].aar` file) and put it in folder `libs`. <br>
+1. Download latest version of **[SDK](https://dl.bintray.com/loopme/maven/com/loopme/loopme-sdk/)** ( `loopme-sdk-[version].aar` file) and put it in folder `libs`. <br>
 Add dependency to `loopme-sdk` in your project ( `build.gradle` file):<br>
 
 ```
