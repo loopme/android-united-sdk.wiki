@@ -23,6 +23,7 @@
 * `300dp` and `250dp` in another cases such as for `RichMedia Ad`, `Image` and `Video`.<br/>
 
  **`LoopMeBanner` Initialization.**
+ **NOTE:** `getInstance` call will return `null` if your app's minSdk < 21. *Make sure your app code is aware of that.*
 ```java
 public class SimpleBannerActivity extends AppCompatActivity implements LoopMeBanner.Listener {
 
