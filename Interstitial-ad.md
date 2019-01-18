@@ -1,4 +1,4 @@
-* Init and load
+* Init and load. **NOTE:** `getInstance` call will return `null` if your app's minSdk < 21. *Make sure your app code is aware of that.*
 ```java
 public class YourActivity extends Activity implements LoopMeInterstitial.Listener {
   
