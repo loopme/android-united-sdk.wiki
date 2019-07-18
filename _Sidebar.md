@@ -2,6 +2,7 @@
 * [Features](./Features)
 * [Requirements](./Requirements)
 * [SDK Integration](./SDK-Integration)
+   * [Initialization](./Initialization)
    * [Interstitial ad](./Interstitial-ad)
    * [Banner, Expandable Banner ad](./Banner,-Expandable-Banner-ad)
    * [Banner inside RecyclerView](./Banner-inside-RecyclerView)
@@ -9,7 +10,5 @@
 * [Sample projects](./Sample-projects)
 * [Advanced settings](./Advanced-Settings)
 * [FAQ](./FAQ)
-* [What's-new](./What's-new)
-* [Change Log.md](https://github.com/loopme/android-united-sdk/blob/master/CHANGELOG.md)
+* [Changelog](https://github.com/loopme/android-united-sdk/blob/master/CHANGELOG.md)
 * [License](./License)
-
