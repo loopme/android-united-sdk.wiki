@@ -11,7 +11,7 @@ To use it, add the following to your `build.gradle` file:<br>
 ```
 
 ```
-    dependencies { implementation 'com.loopme:loopme-sdk:7.0.0' }
+    dependencies { implementation 'com.loopme:loopme-sdk:7.0.1' }
 ```
 
 An appKey is required to use the `loopme-sdk`. The appKey uniquely identifies your app to the LoopMe ad network. (Example appKey: 7643ba4d53.) To get an appKey visit the [LoopMe Dashboard](https://brand.loopme.com/), and follow [instruction](https://docs.google.com/document/d/1mXoWMVMvrfd5URvpWfCnFt89uL96PgT7usisCTa1K34/edit#).
