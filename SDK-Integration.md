@@ -1,7 +1,16 @@
-### SDK v8.0.0 integration changes
-- Your app mustAndroidX migration. See [https://developer.android.com/jetpack/androidx/migrate] for more information
-- specify the `sourceCompatibility` and `targetCompatibility` as below to prevent compilation errors with [android-browser-helper](https://github.com/GoogleChrome/android-browser-helper):
-
+### SDK v8.0.0 integration breaking changes
+- AndroidX migration. See https://developer.android.com/jetpack/androidx/migrate for more information
+- specify the `sourceCompatibility` and `targetCompatibility` for `compileOptions` scope in your module's `build.gradle` file as below to prevent compilation errors with [android-browser-helper](https://github.com/GoogleChrome/android-browser-helper):
+```
+   android {
+      ...
+      compileOptions {
+         sourceCompatibility = JavaVersion.VERSION_1_7
+         targetCompatibility = JavaVersion.VERSION_1_8
+      }
+   }
+```
+### LoopMe SDK Bintray repository
 LoopMe SDK is available as an AAR via jCenter.<br>
 To use it, add the following to your `build.gradle` file:<br>
 
