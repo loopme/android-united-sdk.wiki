@@ -1,4 +1,4 @@
-### SDK v8.0.0 integration breaking changes
+### SDK v8.0.0 breaking changes
 - AndroidX migration. See https://developer.android.com/jetpack/androidx/migrate for more information
 - specify the `sourceCompatibility` and `targetCompatibility` for `compileOptions` scope in your module's `build.gradle` file as below to prevent compilation errors with [android-browser-helper](https://github.com/GoogleChrome/android-browser-helper):
 ```
