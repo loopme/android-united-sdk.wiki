@@ -1,3 +1,7 @@
+### SDK v8.0.0 integration changes
+- Your app mustAndroidX migration. See [https://developer.android.com/jetpack/androidx/migrate] for more information
+- specify the `sourceCompatibility` and `targetCompatibility` as below to prevent compilation errors with [android-browser-helper](https://github.com/GoogleChrome/android-browser-helper):
+
 LoopMe SDK is available as an AAR via jCenter.<br>
 To use it, add the following to your `build.gradle` file:<br>
 
