@@ -25,8 +25,8 @@ RelativeLayout root = (RelativeLayout) findViewById(R.id.root_view);
 MinimizedMode mode = new MinimizedMode(root);
 mNativeVideoAdapter.setMinimizedMode(mode);
 ```
-<img src="screenshots/normal.png" alt="Native video" width="128">
-<img src="screenshots/shrink.png" alt="Minimized mode" width="128">
+<img src="https://raw.githubusercontent.com/wiki/loopme/android-united-sdk/assets/interstitial.gif" alt="Native video" width="128">
+<img src="https://raw.githubusercontent.com/wiki/loopme/android-united-sdk/assets/simple_banner_minimized.gif" alt="Minimized mode" width="128">
 
 * <b>Config preloading settings</b><br>
 By default video ad can be loaded only on wi-fi connection. To turn on it also for mobile network you need to call `useMobileNetworkForCaching(true)`
