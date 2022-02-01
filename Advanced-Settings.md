@@ -25,7 +25,6 @@ RelativeLayout root = (RelativeLayout) findViewById(R.id.root_view);
 MinimizedMode mode = new MinimizedMode(root);
 mNativeVideoAdapter.setMinimizedMode(mode);
 ```
-<img src="https://raw.githubusercontent.com/wiki/loopme/android-united-sdk/assets/interstitial.gif" alt="Native video" width="128">
 <img src="https://raw.githubusercontent.com/wiki/loopme/android-united-sdk/assets/simple_banner_minimized.gif" alt="Minimized mode" width="128">
 
 * <b>Config preloading settings</b><br>
