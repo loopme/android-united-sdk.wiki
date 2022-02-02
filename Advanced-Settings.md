@@ -1,3 +1,11 @@
+* <b>Custom GDPR parameter</b><br>
+If your application already has the Consent Management Platform (CMP) (Consent Framework) implemented, LoopMe SDK will automatically get consent string from the default storage or you can add GDPR parameter in request by calling:
+```java
+LoopMeSdk.Configuration conf = new LoopMeSdk.Configuration();
+conf.setPublisherConsent(new GdprChecker.PublisherConsent("BO9ZhJEO9ZhJEAAABBENDW-AAAAyPAAA"));
+LoopMeSdk.initialize(this, conf, this);
+```
+
 * <b>Custom request parameters</b><br>
 You can add new parameter(s) in request by calling:
 `addCustomParameter(String param, String paramValue)` method from `LoopMeInterstitial` or `LoopMeBanner` instance.
